@@ -1,0 +1,37 @@
+#pragma once
+
+// DAC volume attenuation codes, one step is -0.5 dB.
+#define BOARD_DEFAULT_ATTENUATION 80
+#define BOARD_START_MIN_ATTENUATION 60
+#define BOARD_MIN_ATTENUATION 24
+
+#define BOARD_RAW_RAIL_SETTLE_MS 20
+#define BOARD_VP_SETTLE_MS 10
+#define BOARD_DAC_RAIL_SETTLE_MS 10
+#define BOARD_AMP_RAIL_SETTLE_MS 20
+#define BOARD_AMP_ENABLE_SETTLE_MS 2
+#define BOARD_AMP_SHUTDOWN_SETTLE_MS 2
+#define BOARD_DAC_RAIL_OFF_MS 10
+#define BOARD_DAC_RESET_LOW_MS 2
+#define BOARD_DAC_RESET_RELEASE_MS 20  // Bring-up margin before the first I2C transfer.
+#define BOARD_PCM_FADE_MS 5
+#define BOARD_KEEP_DAC_RAILS_ON 1  // Bench mode for checking DAC power and I2C.
+#define BOARD_DAC_GPIO_I2C 1  // Bench comparison with the BK7258 I2C1 controller.
+#define BOARD_DAC_SCL GPIO_38
+#define BOARD_DAC_SDA GPIO_39
+
+#define BOARD_VOLUME_SAVE_IDLE_MS 750
+
+#define BOARD_LCD_SPI_HZ 10000000
+#define BOARD_LCD_MADCTL 0xa0  // Landscape, MY | MV, RGB.
+#define BOARD_LCD_X_OFFSET 0
+#define BOARD_LCD_Y_OFFSET 34
+#define BOARD_LCD_INVERT 1
+#define BOARD_LCD_BACKLIGHT_ON 1
+
+// R102/R103 divider loaded by R106 + R111 when Q6 conducts.
+#define BOARD_BATTERY_SCALE_X1000 4673
+#define BOARD_BATTERY_VALID_MIN_MV 2500
+#define BOARD_BATTERY_VALID_MAX_MV 4500
+#define BOARD_BATTERY_EMPTY_MV 3300
+#define BOARD_BATTERY_FULL_MV 4200

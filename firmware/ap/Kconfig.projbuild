@@ -1,0 +1,8 @@
+menu "Headphone firmware"
+
+config A2DP_SINK_DEMO
+    bool "Enable A2DP sink"
+    default y
+    depends on BT
+
+endmenu
