@@ -1,5 +1,7 @@
 # EarAmp · BK7258 无线耳放
 
+立创开源网址：https://oshwhub.com/abeo2069/project_eqszkdfk?jspm=hub.zy.zp.gc1___hub.hm.zp&jlc_vid=QVFbU1MCEwUMAlcDElNbVwZfT1ZXU1QFQQILAgcFTgcxVlNfQVlWVFFeRVlWUTtWKAkaExQVTU5BCwcDEwBABApZHQxTCwcDEwBADwk%3D
+
 EarAmp 是基于立创 BK7258 模组的双声道蓝牙耳放原型。手机或电脑通过经典蓝牙发送音频，BK7258 解码 SBC，经 I²S2 送入 Cirrus Logic CS43198，再由两颗 OPA1622 驱动 3.5 mm 单端和 4.4 mm 平衡耳机输出。板上的横屏显示音量、蓝牙和电源状态，电脑可通过独立的 BLE 服务读取调试信息。
 
 当前硬件基线是 **2026-12-04 PCB2**。样机已完成 UART 烧录、CS43198 识别和 48 kHz 本地测试音流程。两种耳机口的负载测试、44.1 kHz 实测波形、长时间蓝牙播放及最新固件的爆音复测见[验证状态](docs/engineering.md#验证状态与复测)。
